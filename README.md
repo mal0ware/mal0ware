@@ -136,16 +136,12 @@
 
 <table align="center">
   <tr>
-    <td align="right" width="160"><a href="https://doi.org/10.5281/zenodo.19688805"><b>Beating the Market</b></a></td>
-    <td>Sole-author paper on how likely an actively managed fund is to beat the S&amp;P 500, using 97 years of total returns (1928 to 2024). Even a top-quartile track record implies only a 26% chance of real skill, against a 10% base rate. Every number in the paper reproduces from a seed-pinned function call, and CI re-checks the headline results on every push. <a href="https://doi.org/10.5281/zenodo.19688805">DOI</a> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6625558">SSRN</a> · <a href="https://github.com/mal0ware/sp500-active-management-analysis">Repo</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>SocialX Lab, NJIT</b></td>
+    <td align="right" width="160"><b>SocialX Lab, NJIT</b></td>
     <td>Undergraduate researcher, spring 2026, on a study of digital patronage on streaming platforms. I ran participant interviews, coded the qualitative data, and co-wrote sections of the paper, which was submitted to CHI PLAY.</td>
   </tr>
   <tr>
     <td align="right"><a href="https://github.com/mal0ware/Pharos"><b>Pharos</b></a></td>
-    <td>Survey of current AI research: world models and JEPA, self-play, continual learning, and formal verification. Each citation is tagged as shipped, announced or theory, and a zero-dependency simulation reproduces the central result of <i>Scaling Self-Play with Self-Guidance</i>.</td>
+    <td>Survey of AI research as of July 2026 (archived): world models and JEPA, self-play, continual learning, and formal verification. Each citation is tagged as shipped, announced or theory, and a zero-dependency simulation reproduces the central result of <i>Scaling Self-Play with Self-Guidance</i>.</td>
   </tr>
 </table>
 
