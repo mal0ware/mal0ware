@@ -1,177 +1,60 @@
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                        MAL0 · PROFILE README                       -->
-<!--   Accent: #7800F0 (120,0,240) · highlights #A855F7 / #C77DFF       -->
-<!--   Layout: flagship → selected projects → research → shipped →      -->
-<!--   activity. Facts last checked against the repos 2026-11-26.       -->
-<!-- ════════════════════════════════════════════════════════════════ -->
-
-<!-- ───────────────────────────── BANNER ──────────────────────────── -->
-<div align="center">
-  <img src="./assets/banner.gif" width="840" alt="banner" />
-</div>
-
-<!-- ──────────────────────── NAME · TAGLINE ───────────────────────── -->
-<div align="center">
-  <a href="https://github.com/mal0ware">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A855F7&center=true&vCenter=true&width=640&height=70&lines=Mal0;Agentic+systems+%26+applied+AI;for+the+love+of+the+game." alt="Mal0: agentic systems and applied AI, for the love of the game." />
-  </a>
-</div>
-
-<p align="center"><sub>B.S. Computer Science, NJIT (expected 2029) &nbsp;·&nbsp; Wood-Ridge, NJ</sub></p>
-
+<!-- Profile README. The images in assets/ come in pairs, a print copy for light themes and a safelight copy for dark ones.
+     They are generated. To change a number, edit the data block in tools/build.py and run it: the images, alt text and text table all follow. -->
 <p align="center">
-  <a href="https://linkedin.com/in/mal0ware"><img src="https://img.shields.io/badge/LinkedIn-7800F0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://discordapp.com/users/662660031606423553"><img src="https://img.shields.io/badge/Discord-7800F0?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://mal0ss.com/"><img src="https://img.shields.io/badge/Website-7800F0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:mal0ss.network@gmail.com"><img src="https://img.shields.io/badge/Email-7800F0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://orcid.org/0009-0004-0206-2296"><img src="https://img.shields.io/badge/ORCID-7800F0?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+<img src="./assets/banner.gif" width="100%" alt="Pixel art, animated: a knight resting beside a bonfire at night" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.svg" /><img src="./assets/cover-light.svg" width="100%" alt="File cover. Mal, GitHub mal0ware. NJIT, B.S. Computer Science, expected May 2029. Wood-Ridge, NJ. Statement: I&#x27;m very good at solving problems with AI tools. Builds: AI agents, MCP servers, evals, and the systems under them. Stamped: available, summer 2027, AI engineering intern." /></picture>
+<a href="https://mal0ss.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/route-site-dark.svg" /><img src="./assets/route-site-light.svg" width="24%" alt="Site: mal0ss.com" /></picture></a>
+<a href="https://mal0ss.com/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/route-resume-dark.svg" /><img src="./assets/route-resume-light.svg" width="24%" alt="Resume: mal0ss.com/resume" /></picture></a>
+<a href="https://linkedin.com/in/mal0ware"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/route-linkedin-dark.svg" /><img src="./assets/route-linkedin-light.svg" width="24%" alt="LinkedIn: in/mal0ware" /></picture></a>
+<a href="mailto:mal0ss.network@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/route-email-dark.svg" /><img src="./assets/route-email-light.svg" width="24%" alt="Email: mal0ss.network@gmail.com" /></picture></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ──────────────────────────── BIO ──────────────────────────────── -->
-<p align="center">
-  I build agentic systems and the infrastructure under them: a trading platform, AI agents, a world model, and developer tools. I learn a new field by building something real in it, from scratch and with tests.
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ─────────────────────────── FLAGSHIP ──────────────────────────── -->
-<h3 align="center"><code>// flagship</code></h3>
-
-<div align="center">
-  <a href="https://mal0ss.com/">
-    <img src="./assets/hermes.svg" width="840" alt="Hermes, a private event-driven trading platform: 260+ event types, about 90 services, about 10,000 automated tests, +9.2% on a live IPO trade, a 0.95 Deflated Sharpe ratio promotion gate, and a Rust SEC filing parser about 10 times faster than the Python version" />
-  </a>
-</div>
+<p align="center">Hi, I'm Mal (mal0ware), a computer science student at NJIT. I'm looking for an AI engineering internship for summer 2027. Everything below is a solo project, and every card is a link.</p>
 
 <p align="center">
-  Hermes is a Python asyncio engine built on a typed event spine of about 265 event types. A workspace of 14 Rust crates holds the order book and the SEC filing parser, and the desktop cockpit is Tauri + SolidJS. It runs every day on my own PC in practice mode.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/part-agents-dark.svg" /><img src="./assets/part-agents-light.svg" width="100%" alt="Part 1 of 3: Agents and evals. Four public repos. Each card opens its repo." /></picture>
+<a href="https://github.com/mal0ware/Orpheus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/orpheus-dark.svg" /><img src="./assets/orpheus-light.svg" width="49%" alt="Exhibit A: Orpheus. AI agents inside a live REAPER session. 80 tools an agent can call. An MCP server for REAPER, a digital audio workstation. It reads the project, analyzes audio (tempo, key, chords, stems, lyrics) and writes tracks, MIDI and effects back. 1,500+ Python tests and 750+ Lua checks." /></picture></a>
+<a href="https://github.com/mal0ware/Kaizen"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kaizen-dark.svg" /><img src="./assets/kaizen-light.svg" width="49%" alt="Exhibit B: Kaizen. A personal AI agent with an approval gate. 425 tests, plus a scenario eval suite. It learns my preferences from conversation and proposes changes to itself. Nothing changes until I approve it. Each message goes to a local, cheap or frontier model. Handwritten note: Built and tested. Not deployed yet." /></picture></a>
+<a href="https://github.com/mal0ware/agon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/agon-dark.svg" /><img src="./assets/agon-light.svg" width="49%" alt="Exhibit C: agon. Do debating AI agents beat a simple vote? Mostly no, at the same token budget. On 250 true-or-false claims about SEC filings, debate led a majority vote by 1.0 to 2.8 points and no gap survived correction. Five-line answers beat two-line ones by 16 to 24 points. Handwritten note: I published the null result." /></picture></a>
+<a href="https://github.com/mal0ware/Oneiros"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/oneiros-dark.svg" /><img src="./assets/oneiros-light.svg" width="49%" alt="Exhibit D: Oneiros. A small world model, exposed as MCP tools. 95% of goals reached. Random actions: 20%. It learns how a small 2D test world moves, predicts the next latent state with no pixel reconstruction, and plans in latent space. It trains in about 20 seconds on a CPU." /></picture></a>
 </p>
 
 <p align="center">
-  It has made money once. On 12 June 2026 it bought 41 shares of the SpaceX IPO at $150 in Nasdaq's opening auction, and I sold them by hand at about $163.80, a gain of $566 (+9.2%). That is one trade, so it shows the execution works and nothing more. No strategy has yet passed the tests Hermes requires before it may trade real money by itself (a Deflated Sharpe ratio of at least 0.95, plus PSR and PBO), and that lane is locked in code until one does.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/part-flagship-dark.svg" /><img src="./assets/part-flagship-light.svg" width="100%" alt="Part 2 of 3: The flagship. Private repo. The card opens my site." /></picture>
+<a href="https://mal0ss.com/markets"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hermes-dark.svg" /><img src="./assets/hermes-light.svg" width="100%" alt="Exhibit E, the flagship: Hermes. Event-driven trading platform. Python asyncio, Rust, TypeScript. About 9,900 automated tests across about 670 files, on a 3-version CI matrix, recounted 2026-11-27. 260+ event types on a typed bus, about 90 services, a Deflated Sharpe ratio of 0.95 that a strategy must clear, and one live IPO trade that closed 9.2% above the opening cross, entry automated and exit by hand. I built it alone with multi-agent AI workflows: 19-agent audit programs and adversarial review gates. Handwritten note: One trade. It shows the execution works and nothing more. The repository is private. Writeup on request." /></picture></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
+<p>It has made money once. On 12 June 2026 it bought 41 shares of the SpaceX IPO at &#36;150 in Nasdaq's opening auction, and I sold them by hand at about &#36;163.80, a gain of &#36;566. That is one trade, so it shows the execution works and nothing more. No strategy has yet passed the tests Hermes requires before it may trade real money by itself, and that lane is locked in code until one does.</p>
 
-<!-- ──────────────────────── SELECTED PROJECTS ────────────────────── -->
-<h3 align="center"><code>// selected projects</code></h3>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/part-systems-dark.svg" /><img src="./assets/part-systems-light.svg" width="100%" alt="Part 3 of 3: Systems and proof. Three public repos." /></picture>
+<a href="https://mal0ware.github.io/Singularity/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-dark.svg" /><img src="./assets/singularity-light.svg" width="32%" alt="Exhibit F: Singularity. A black hole, rendered in real time. 4 GPU backends: Metal, Vulkan, WebGPU, CUDA. One light ray per pixel through Schwarzschild and Kerr spacetime." /></picture></a>
+<a href="https://github.com/mal0ware/agora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/agora-dark.svg" /><img src="./assets/agora-light.svg" width="32%" alt="Exhibit G: agora. An order book that replays a Nasdaq day. 7.9M messages a second, on one core. 268.7 million messages for 8,906 stocks. The share ledger balances exactly at the close." /></picture></a>
+<a href="https://github.com/mal0ware/procrustes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/procrustes-dark.svg" /><img src="./assets/procrustes-light.svg" width="32%" alt="Exhibit H: procrustes. Tests a backtest for overfitting. 0.7% false passes when no rule has an edge. 11% of planted Sharpe ratios of 1 caught." /></picture></a>
+</p>
 
-<table align="center">
-  <tr>
-    <td align="right" width="160"><a href="https://github.com/mal0ware/Singularity"><b>Singularity</b></a></td>
-    <td>Real-time black-hole renderer in C++20 that traces light through the Schwarzschild and Kerr metrics, one ray per pixel. It has four GPU backends (Metal, Vulkan, WebGPU, CUDA). Three share one physics core and WebGPU is a hand port. Its tests check it against closed-form general relativity, including Kerr ISCO radii to within 0.1%. <a href="https://mal0ware.github.io/Singularity/"><b>Run it in your browser</b></a></td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/Orpheus"><b>Orpheus</b></a></td>
-    <td>MCP server that lets Claude or any MCP client work inside a live REAPER session. It analyzes audio you own (tempo, key, chords, stems, lyrics) and writes tracks, MIDI and FX, asking before each change. A Lua bridge inside REAPER talks to the Python server over hardened file IPC, and it has been verified live on REAPER 7.78 and 7.83.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/agora"><b>agora</b></a></td>
-    <td>Limit order book and matching engine in Rust that rebuilds a full Nasdaq trading day from the exchange's own ITCH 5.0 messages. It replays 268.7 million messages for 8,906 stocks in 34.2 seconds on one core, about 7.9 million messages a second, and the share ledger balances exactly at the close.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/procrustes"><b>procrustes</b></a></td>
-    <td>Tools that check whether a backtest was stretched to fit: the deflated Sharpe ratio, the probability of backtest overfitting, purged cross-validation and multiple-testing adjustments. On a real family of 118 correlated trend rules with no edge, the deflated Sharpe ratio passed a winner 0.7% of the time, and it caught a planted Sharpe ratio of 1 only 11% of the time.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/Oneiros"><b>Oneiros</b></a></td>
-    <td>Learned latent world model that an agent plans with over MCP. It predicts the next latent state JEPA-style, with no pixel reconstruction, and plans in latent space with model-predictive control. In a toy 2D world the planner reaches the goal 95% of the time over 20 seeded runs, against 20% for random actions. The whole thing trains in about 20 seconds on a CPU.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/Kaizen"><b>Kaizen</b></a></td>
-    <td>Personal AI agent built to run around the clock. It routes each request to a local, cheap or frontier model by difficulty, distills what it sees into memory (SQLite by default, Postgres with pgvector as an option), and applies changes to itself only after I approve them. Tested against Postgres and pgvector; deployment is next.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/anansi"><b>anansi</b></a></td>
-    <td>Claude Code plugin and standalone CLI for YouTube. Share a link and Claude gets a timestamped transcript, search results, or an mp4/m4a download. Standard-library Python with no API keys; it fetches yt-dlp and keeps it updated on its own.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/Kiroku"><b>Kiroku</b></a></td>
-    <td>Paste any text containing YouTube links and get every transcript merged onto your clipboard, or the video and audio files. A concurrent C++20 CLI (parallel workers, proxy rotation, a 7-day cache) plus a local web UI that can pull in your open YouTube tabs through a companion browser extension.</td>
-  </tr>
+<p align="center">
+Also on file: <a href="https://github.com/mal0ware/anansi">anansi</a>, a Claude Code plugin and CLI that fetches YouTube transcripts, and <a href="https://github.com/mal0ware/Kiroku">Kiroku</a>, a concurrent C++20 YouTube transcript CLI with a local web UI.<br />
+At the SocialX Lab at NJIT in spring 2026 I ran participant interviews, coded the data and co-wrote sections of a paper submitted to CHI PLAY.
+</p>
+
+<details>
+<summary>Read this file as text, with the source of each number</summary>
+<br />
+<table>
+<tr><th>Exhibit</th><th>What it is</th><th>Numbers</th><th>Where they come from</th></tr>
+<tr><td><b>A · Orpheus</b><br /><a href="https://github.com/mal0ware/Orpheus">github.com/mal0ware/Orpheus</a></td><td>AI agents inside a live REAPER session. An MCP server for REAPER, a digital audio workstation. It reads the project, analyzes audio (tempo, key, chords, stems, lyrics) and writes tracks, MIDI and effects back.</td><td>80 tools in the default profile. 1,500+ Python tests and 750+ Lua checks.</td><td>README status block: 80 tools, 1,681 Python tests and 758 Lua checks, re-checked 2026-12-16.</td></tr>
+<tr><td><b>B · Kaizen</b><br /><a href="https://github.com/mal0ware/Kaizen">github.com/mal0ware/Kaizen</a></td><td>A personal AI agent with an approval gate. It learns my preferences from conversation and proposes changes to itself. Nothing changes until I approve it. Each message goes to a local, cheap or frontier model.</td><td>425 tests, plus scenario evals that read the agent's state after a short conversation.</td><td>README, Status: 425 tests, of which 422 need no infrastructure and run in CI. README, Evals: 55 scenarios pass in CI, with 1 known gap listed.</td></tr>
+<tr><td><b>C · agon</b><br /><a href="https://github.com/mal0ware/agon">github.com/mal0ware/agon</a></td><td>Do debating AI agents beat a simple vote? A study on two small local models, at the same budget of generated tokens.</td><td>A two-round debate of three agents against a majority vote of six answers, on 250 claims. Debate led by 1.0 to 2.8 points, and no gap survived a multiple-testing correction. Five-line answers scored 16 to 24 points above two-line ones.</td><td>README tables and results/comparisons.md. <code>uv run python scripts/reproduce.py</code> replays the logged model calls and rebuilds every table.</td></tr>
+<tr><td><b>D · Oneiros</b><br /><a href="https://github.com/mal0ware/Oneiros">github.com/mal0ware/Oneiros</a></td><td>A small world model, exposed as MCP tools. It learns how a small 2D test world moves, predicts the next latent state with no pixel reconstruction, and plans in latent space.</td><td>The planner reached the goal in 19 of 20 seeded runs (95%). Random actions reached it in 4 of 20 (20%). The test world is a small 2D one. Training takes about 20 seconds on a CPU.</td><td>README, Verified results. <code>python -m oneiros.demo_agent --seed 0 --k 20</code> prints both rates.</td></tr>
+<tr><td><b>E · Hermes</b><br /><a href="https://mal0ss.com/markets">mal0ss.com/markets</a></td><td>Event-driven trading platform. Python asyncio, Rust, TypeScript. I built it alone with multi-agent AI workflows: 19-agent audit programs and adversarial review gates.</td><td>About 9,900 automated tests across about 670 files. 260+ event types, about 90 services. A strategy must clear a Deflated Sharpe ratio of 0.95 before it may trade real money by itself. One live IPO trade closed 9.2% above the opening cross.</td><td>Private repo. Counted on 2026-11-27: 9,987 test functions in 670 files, 265 event classes, 88 service modules.</td></tr>
+<tr><td><b>F · Singularity</b><br /><a href="https://mal0ware.github.io/Singularity/">mal0ware.github.io/Singularity</a></td><td>A black hole, rendered in real time. One light ray per pixel through Schwarzschild and Kerr spacetime.</td><td>4 GPU backends: Metal, Vulkan, WebGPU and CUDA. The WebGPU build runs in the browser.</td><td>README, backends table. The demo is the card's link.</td></tr>
+<tr><td><b>G · agora</b><br /><a href="https://github.com/mal0ware/agora">github.com/mal0ware/agora</a></td><td>An order book that replays a Nasdaq day. 268.7 million messages for 8,906 stocks. The share ledger balances exactly at the close.</td><td>268.7 million ITCH 5.0 messages for 8,906 stocks in 34.2 seconds on one core, the median of ten runs. That is 7.9 million messages a second.</td><td>README, first paragraph, and results/*.csv.</td></tr>
+<tr><td><b>H · procrustes</b><br /><a href="https://github.com/mal0ware/procrustes">github.com/mal0ware/procrustes</a></td><td>Tools that check whether a backtest was stretched to fit: the deflated Sharpe ratio, the probability of backtest overfitting, purged cross-validation and multiple-testing adjustments.</td><td>On 118 correlated trend rules with no real edge, the deflated Sharpe ratio passed a winner 0.7% of the time. It caught a planted Sharpe ratio of 1 only 11% of the time.</td><td>README, The result, and results/family.md.</td></tr>
 </table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ──────────────────────── QUANT REPLICATIONS ───────────────────── -->
-<h3 align="center"><code>// quant replications</code></h3>
+<p>Mal (mal0ware). NJIT, B.S. Computer Science, expected May 2029. Wood-Ridge, NJ. <a href="https://mal0ss.com/">mal0ss.com</a> · <a href="https://mal0ss.com/resume">resume</a> · <a href="https://linkedin.com/in/mal0ware">LinkedIn</a> · <a href="mailto:mal0ss.network@gmail.com">mal0ss.network@gmail.com</a></p>
+</details>
 
 <p align="center">
-  Fourteen more small repositories in the same form as procrustes. Each takes a paper or a claim, tests it on free public data, and reports what did not replicate.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/end-dark.svg" /><img src="./assets/end-light.svg" width="100%" alt="End of file. This file has a second copy. Change your theme to read it." /></picture>
 </p>
-
-<table align="center">
-  <tr>
-    <td align="right" width="160"><b>Microstructure</b></td>
-    <td><a href="https://github.com/mal0ware/undertow">undertow</a>: order-flow imbalance (Cont, Kukanov and Stoikov) and an Avellaneda-Stoikov quoter replayed on five days of Binance BTCUSDT perpetual data</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Options</b></td>
-    <td><a href="https://github.com/mal0ware/triptych">triptych</a>: pricing by closed form, binomial tree and Monte Carlo, with American options by Longstaff-Schwartz · <a href="https://github.com/mal0ware/meniscus">meniscus</a>: arbitrage-free SVI surfaces and a Heston calibration study · <a href="https://github.com/mal0ware/hedgerow">hedgerow</a>: delta hedging with transaction costs against deep hedging on the same simulated paths</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Portfolios and risk</b></td>
-    <td><a href="https://github.com/mal0ware/occam">occam</a>: mean-variance, shrinkage, hierarchical risk parity and Black-Litterman against the 1/N portfolio (DeMiguel, Garlappi and Uppal 2009) · <a href="https://github.com/mal0ware/static">static</a>: random matrix cleaning of correlation matrices · <a href="https://github.com/mal0ware/canary">canary</a>: VaR and expected shortfall backtests, GARCH against HAR · <a href="https://github.com/mal0ware/ballast">ballast</a>: volatility-managed portfolios (Moreira and Muir 2017) and the out-of-sample critique</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Time series</b></td>
-    <td><a href="https://github.com/mal0ware/hindsight">hindsight</a>: Hamilton filter against Kim smoother, with the look-ahead gain in a regime strategy measured · <a href="https://github.com/mal0ware/tenor">tenor</a>: PCA of US Treasury yields and Diebold-Li forecasts against a random walk</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Empirical studies</b></td>
-    <td><a href="https://github.com/mal0ware/quorum">quorum</a>: insider cluster buys on the SEC's insider transaction data · <a href="https://github.com/mal0ware/plumbline">plumbline</a>: calibration and favourite-longshot bias in prediction markets · <a href="https://github.com/mal0ware/agon">agon</a>: multi-agent LLM debate against single-model baselines on financial-filing questions, at equal cost</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tools</b></td>
-    <td><a href="https://github.com/mal0ware/coroner">coroner</a>: command-line autopsy for a trade log (permutation test, split halves, leave-out of the best trades, cost share)</td>
-  </tr>
-</table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ─────────────────────────── RESEARCH ──────────────────────────── -->
-<h3 align="center"><code>// research</code></h3>
-
-<table align="center">
-  <tr>
-    <td align="right" width="160"><b>SocialX Lab, NJIT</b></td>
-    <td>Undergraduate researcher, spring 2026, on a study of digital patronage on streaming platforms. I ran participant interviews, coded the qualitative data, and co-wrote sections of the paper, which was submitted to CHI PLAY.</td>
-  </tr>
-  <tr>
-    <td align="right"><a href="https://github.com/mal0ware/Pharos"><b>Pharos</b></a></td>
-    <td>Survey of AI research as of July 2026 (archived): world models and JEPA, self-play, continual learning, and formal verification. Each citation is tagged as shipped, announced or theory, and a zero-dependency simulation reproduces the central result of <i>Scaling Self-Play with Self-Guidance</i>.</td>
-  </tr>
-</table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ─────────────────────────── SHIPPED ───────────────────────────── -->
-<h3 align="center"><code>// also shipped</code></h3>
-
-<p align="center">
-  <b>Cerebras-Protocol</b> (private): automated IPO opening-cross execution, built in 7 days, that filled at the Nasdaq cross in live trading<br/>
-  <a href="https://github.com/mal0ware/Stock-Analyzer"><b>Stock-Analyzer</b></a>: desktop stock analysis app with gradient boosting written from scratch in NumPy, benchmarked against scikit-learn on synthetic data, released for macOS, Windows and Linux<br/>
-  <a href="https://github.com/mal0ware/Threatscope"><b>Threatscope</b></a>: self-hosted mini-SIEM with streaming log ingestion, rule detectors and a DNS classifier, and a React dashboard &nbsp;·&nbsp;
-  <a href="https://github.com/mal0ware/Vixen"><b>Vixen</b></a>: Discord bot with an economy on an append-only ledger, tested against real Postgres and Redis &nbsp;·&nbsp;
-  <a href="https://github.com/mal0ware/Linger"><b>Linger</b></a>: real-time chat platform on FastAPI, Postgres and Redis
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<!-- ─────────────────────────── ACTIVITY ──────────────────────────── -->
-<h3 align="center"><code>// activity</code></h3>
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=mal0ware&hide_border=true&background=0A0611&ring=7800F0&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9C2D6&currStreakNum=F0EAFB&sideNums=F0EAFB&dates=8E7DAB" alt="contribution streak" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mal0ware/mal0ware/output/github-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/mal0ware/mal0ware/output/github-snake-light.svg" alt="snake eating the contribution graph" />
-</picture>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7800F0&height=3" alt="" />
-
-<p align="center"><sub><code>for the love of the game.</code></sub></p>
