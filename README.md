@@ -41,12 +41,12 @@
 
 <div align="center">
   <a href="https://mal0ss.com/">
-    <img src="./assets/hermes.svg" width="840" alt="Hermes, a private event-driven trading platform: 270+ event types, about 90 services, 7,000+ automated tests, +9.2% on a live IPO trade, a 0.95 Deflated Sharpe ratio promotion gate, and a Rust SEC filing parser 10 to 20 times faster than the Python version" />
+    <img src="./assets/hermes.svg" width="840" alt="Hermes, a private event-driven trading platform: 260+ event types, about 90 services, about 10,000 automated tests, +9.2% on a live IPO trade, a 0.95 Deflated Sharpe ratio promotion gate, and a Rust SEC filing parser about 10 times faster than the Python version" />
   </a>
 </div>
 
 <p align="center">
-  Hermes is a Python asyncio engine built on a typed event spine of about 270 event types. A workspace of 13 Rust crates holds the order book and the SEC filing parser, and the desktop cockpit is Tauri + SolidJS. It runs every day on my own PC in observe and practice modes.
+  Hermes is a Python asyncio engine built on a typed event spine of about 265 event types. A workspace of 14 Rust crates holds the order book and the SEC filing parser, and the desktop cockpit is Tauri + SolidJS. It runs every day on my own PC in practice mode.
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@
 <table align="center">
   <tr>
     <td align="right" width="160"><a href="https://github.com/mal0ware/Singularity"><b>Singularity</b></a></td>
-    <td>Real-time black-hole renderer in C++20 that traces light through the Schwarzschild and Kerr metrics, one ray per pixel. Four GPU backends (Metal, Vulkan, WebGPU, CUDA) run the same physics, and CI checks it against closed-form general relativity, including Kerr ISCO radii to within 0.1%. <a href="https://mal0ware.github.io/Singularity/"><b>Run it in your browser</b></a></td>
+    <td>Real-time black-hole renderer in C++20 that traces light through the Schwarzschild and Kerr metrics, one ray per pixel. It has four GPU backends (Metal, Vulkan, WebGPU, CUDA). Three share one physics core and WebGPU is a hand port. Its tests check it against closed-form general relativity, including Kerr ISCO radii to within 0.1%. <a href="https://mal0ware.github.io/Singularity/"><b>Run it in your browser</b></a></td>
   </tr>
   <tr>
     <td align="right"><a href="https://github.com/mal0ware/Orpheus"><b>Orpheus</b></a></td>
@@ -77,11 +77,11 @@
   </tr>
   <tr>
     <td align="right"><a href="https://github.com/mal0ware/Oneiros"><b>Oneiros</b></a></td>
-    <td>Learned latent world model that an agent plans with over MCP. It predicts the next latent state JEPA-style, with no pixel reconstruction, and plans in latent space with model-predictive control. The planner reaches the goal 95% of the time, against 20% for random actions. The whole thing trains in about 20 seconds on a CPU.</td>
+    <td>Learned latent world model that an agent plans with over MCP. It predicts the next latent state JEPA-style, with no pixel reconstruction, and plans in latent space with model-predictive control. In a toy 2D world the planner reaches the goal 95% of the time over 20 seeded runs, against 20% for random actions. The whole thing trains in about 20 seconds on a CPU.</td>
   </tr>
   <tr>
     <td align="right"><a href="https://github.com/mal0ware/Kaizen"><b>Kaizen</b></a></td>
-    <td>Personal AI agent built to run around the clock. It routes each request to a local, cheap or frontier model by difficulty, distills what it sees into pgvector memory, and applies changes to itself only after I approve them. Tested against Postgres and pgvector; deployment is next.</td>
+    <td>Personal AI agent built to run around the clock. It routes each request to a local, cheap or frontier model by difficulty, distills what it sees into memory (SQLite by default, Postgres with pgvector as an option), and applies changes to itself only after I approve them. Tested against Postgres and pgvector; deployment is next.</td>
   </tr>
   <tr>
     <td align="right"><a href="https://github.com/mal0ware/anansi"><b>anansi</b></a></td>
@@ -156,8 +156,8 @@
 
 <p align="center">
   <b>Cerebras-Protocol</b> (private): automated IPO opening-cross execution, built in 7 days, that filled at the Nasdaq cross in live trading<br/>
-  <a href="https://github.com/mal0ware/Stock-Analyzer"><b>Stock-Analyzer</b></a>: desktop stock analysis app with gradient boosting written from scratch in NumPy, within 1% of scikit-learn's accuracy, released for macOS, Windows and Linux<br/>
-  <a href="https://github.com/mal0ware/Threatscope"><b>Threatscope</b></a>: self-hosted mini-SIEM with streaming log ingestion, rule and ML detectors, and a React dashboard &nbsp;·&nbsp;
+  <a href="https://github.com/mal0ware/Stock-Analyzer"><b>Stock-Analyzer</b></a>: desktop stock analysis app with gradient boosting written from scratch in NumPy, benchmarked against scikit-learn on synthetic data, released for macOS, Windows and Linux<br/>
+  <a href="https://github.com/mal0ware/Threatscope"><b>Threatscope</b></a>: self-hosted mini-SIEM with streaming log ingestion, rule detectors and a DNS classifier, and a React dashboard &nbsp;·&nbsp;
   <a href="https://github.com/mal0ware/Vixen"><b>Vixen</b></a>: Discord bot with an economy on an append-only ledger, tested against real Postgres and Redis &nbsp;·&nbsp;
   <a href="https://github.com/mal0ware/Linger"><b>Linger</b></a>: real-time chat platform on FastAPI, Postgres and Redis
 </p>
@@ -168,7 +168,6 @@
 <h3 align="center"><code>// activity</code></h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mal0ware&show_icons=true&hide_border=true&bg_color=0A0611&title_color=A855F7&icon_color=7800F0&text_color=C9C2D6&ring_color=7800F0" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=mal0ware&hide_border=true&background=0A0611&ring=7800F0&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9C2D6&currStreakNum=F0EAFB&sideNums=F0EAFB&dates=8E7DAB" alt="contribution streak" />
 </p>
 
